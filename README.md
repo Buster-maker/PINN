@@ -6,15 +6,45 @@ This repository contains the implementation of our proposed physics-informed neu
 
 **The code is currently being organized and will be released progressively.**
 
-We are currently organizing the source code, experimental configurations, and related materials. Additional PDE benchmark implementations, training scripts, and detailed instructions for reproducing the experimental results will be uploaded gradually as the code organization progresses.
+We are currently organizing the source code, experimental configurations, pretrained model weights, and related materials. Additional PDE benchmark implementations and detailed instructions for reproducing the experimental results will be uploaded gradually.
 
-## Current Repository Structure
+## Evaluation
 
-- `navier_stokes/`: Implementation for the Navier–Stokes equations.
-- `utils/`: Utility functions and supporting modules.
+The following commands can be used to evaluate the pretrained model checkpoints once the corresponding implementations and checkpoints are released.
 
-## Future Updates
+### Helmholtz Equation (3D)
 
-We will continue to update this repository with additional benchmark implementations, experimental configurations, and detailed documentation to facilitate the reproducibility of our work.
+```bash
+python evaluate_helmholtz_check.py --weights path/to/params.npy
+```
+
+### Diffusion Equation (3D)
+
+```bash
+python evaluate_diffusion3d_check.py --weights path/to/params.npy
+```
+
+### Klein–Gordon Equation (3D)
+
+```bash
+python evaluate_klein_gordon3d_check.py --weights path/to/params.npy
+```
+
+### Klein–Gordon Equation (4D)
+
+```bash
+python evaluate_klein_gordon4d_check.py --weights path/to/params.npy
+```
+
+Each evaluation script automatically loads the corresponding model parameters (`params.npy`) and experimental configuration (`configs.txt`).
+
+The evaluation metrics include the relative L2 error (RL2) and root mean squared error (RMSE), reported in the following format:
+
+```text
+RL2  = ...
+RMSE = ...
+```
+
+Please ensure that `params.npy` and `configs.txt` are located in the same directory and that the required benchmark data are available.
 
 Thank you for your interest in our research and your patience.
