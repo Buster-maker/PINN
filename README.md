@@ -8,9 +8,18 @@ This repository contains the implementation of our proposed physics-informed neu
 
 We are currently organizing the source code, experimental configurations, pretrained model weights, and related materials. Additional PDE benchmark implementations and detailed instructions for reproducing the experimental results will be uploaded gradually.
 
+## Pretrained Model Weights
+
+The pretrained model weights and corresponding experimental configurations are available at:
+
+- **Download:** [Baidu Netdisk](https://pan.baidu.com/s/1nPcnuOcUyjP1ysDwbZvS2w?pwd=cfs8)
+- **Extraction Code:** `cfs8`
+
+Please download and extract the files before running the evaluation scripts.
+
 ## Evaluation
 
-The following commands can be used to evaluate the pretrained model checkpoints once the corresponding implementations and checkpoints are released.
+The following commands can be used to evaluate the pretrained models on different PDE benchmarks.
 
 ### Helmholtz Equation (3D)
 
